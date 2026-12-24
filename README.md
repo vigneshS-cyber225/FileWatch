@@ -68,3 +68,128 @@ This tool is intended strictly for educational purposes and monitors only my own
 Vignesh
 
 SkillMe Cybersecurity Internship - Week 1
+
+---
+
+## Week 2 - Baseline and Change Detection
+
+### Objective
+
+Extend FileWatch to automatically detect added, modified
+and deleted files using SHA-256 hashes and JSON baselines.
+
+### Features Implemented
+
+- SHA-256 file hashing
+- Recursive folder and subfolder scanning
+- JSON baseline creation and loading
+- Relative file path storage
+- Added, modified and deleted file detection
+- Unchanged folder detection
+- Error handling
+- Automated testing using pytest
+
+### Technologies Used
+
+- Python
+- hashlib
+- pathlib
+- os
+- json
+- sys
+- pytest
+- Visual Studio Code
+
+### How to Run
+
+Install pytest:
+
+```bash
+python -m pip install pytest
+```
+
+Create a baseline:
+
+```bash
+python filewatch.py baseline
+```
+
+Check for changes:
+
+```bash
+python filewatch.py check
+```
+
+Run automated tests:
+
+```bash
+python -m pytest -v
+```
+
+### Change Detection Results
+
+| File | Operation | Result |
+|---|---|---|
+| file6.txt | Added | Detected |
+| file1.txt | Modified | Detected |
+| file3.txt | Deleted | Detected |
+| Remaining files | Unchanged | No changes |
+
+### Automated Test Results
+
+| Test | Status |
+|---|---|
+| SHA-256 Hashing | Passed |
+| Added File Detection | Passed |
+| Modified File Detection | Passed |
+| Deleted File Detection | Passed |
+| Unchanged Folder Detection | Passed |
+| Subfolder Scanning | Passed |
+| JSON Baseline | Passed |
+
+- Total Tests: 7
+- Passed: 7
+- Failed: 0
+
+### Screenshots
+
+#### 1. JSON Baseline
+
+![Baseline](screenshots/week2_baseline.png)
+
+#### 2. Change Detection
+
+![Change Detection](screenshots/week2_changes.png)
+
+#### 3. Automated Testing
+
+![Automated Testing](screenshots/week2_tests.png)
+
+### Important Note
+
+The existing baseline.json stores the original file hashes
+before the demonstration changes.
+
+Run the check command directly to reproduce the change
+detection results.
+
+Creating a new baseline will overwrite the existing baseline.
+
+The Week 1 screenshots are retained for documentation.
+The current program uses the baseline and check commands.
+
+### Legal and Ethical Note
+
+This project is developed for educational purposes.
+Only monitor files and directories that you own or have
+explicit permission to monitor.
+
+### Conclusion
+
+FileWatch successfully detects added, modified and deleted
+files using SHA-256 hashing and JSON baseline comparison.
+
+All seven automated tests passed successfully.
+
+Developed as part of the SkillMe Cybersecurity Internship
+- Week 2.
